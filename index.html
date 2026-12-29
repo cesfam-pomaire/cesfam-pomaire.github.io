@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Intranet · CESFAM Alfarera Rosa Reyes Vilches</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Josefin+Sans:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#fdfaf7;--cab:#f4e8dc;--t:#a98a75;--barra:#8d6c5f;--tit:#3a271c;--sub:#6b4a2c;--muted:#4d3c31;--btn:#b84e2f;--btn2:#9a3f24;--foco:#1c6b69;--link:#9a3f24;--borde:#a08d80;--campo:#fff;--mal:#a3261b;--f1:#cfe4e2;--f2:#f6d9c9;--f3:#f5e3b3;--f4:#ecdcd2}
+@media(prefers-color-scheme:dark){:root{--bg:#2e3440;--cab:#272c36;--t:#4c566a;--barra:#272c36;--tit:#eceff4;--sub:#eceff4;--muted:#d3dae6;--foco:#9dbbdb;--link:#f0b49f;--borde:#7d899f;--campo:#3b4252;--mal:#ffb3a7;--f1:#3b5561;--f2:#594a4d;--f3:#544f47;--f4:#474660}
+.logo g[fill="#84613C"]{fill:#eceff4}.logo g[fill="#DC633C"]{fill:#f7cdb9}.logo g[fill="#BE3C87"]{fill:#efc3dc}.logo g[fill="#9DC158"]{fill:#d9e8b8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tit);font:16px/1.5 Figtree,system-ui,sans-serif}
+/* Fondo: manchas que imitan la intranet, sin ningún dato real */
+.fondo{position:fixed;inset:-80px;overflow:hidden;filter:blur(38px) saturate(1.15);background:var(--bg);pointer-events:none}
+.fondo>div{opacity:.55}
+.f-cab{height:190px;padding:110px 130px 0;background:var(--cab);display:flex;justify-content:space-between}
+.f-cab i{width:26%;height:36px;background:var(--t)}.f-cab i+i{background:var(--bg)}
+.f-bar{height:46px;background:var(--barra)}
+.f-pag{padding:44px 120px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:36px}
+.f-pag div{height:250px;border-radius:20px;background:var(--f2)}
+.f-pag div:nth-child(5n+2){background:var(--f1)}.f-pag div:nth-child(5n+3){background:var(--f3)}.f-pag div:nth-child(5n+4){background:var(--f1)}.f-pag div:nth-child(5n){background:var(--f4)}
+@media(max-width:700px){.f-pag{grid-template-columns:1fr 1fr}}
+main{position:relative;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 24px;text-align:center}
+.logo{width:clamp(116px,15vw,150px);margin-bottom:20px}.logo svg{display:block;width:100%;height:auto}
+h1{margin:0;font:700 clamp(29px,4.2vw,42px)/1.08 "Josefin Sans",system-ui,sans-serif;text-wrap:balance}
+h1 span{display:block;margin-top:8px;font-size:.7em;font-weight:600;color:var(--sub)}
+.sub{margin:12px 0 0;font:600 clamp(20px,2.6vw,25px)/1.2 "Josefin Sans",system-ui,sans-serif;color:var(--sub)}
+.menor{margin:12px 0 0;color:var(--muted);overflow-wrap:anywhere}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;margin:36px 0 8px;padding:21px 42px;border-radius:44px;background:var(--btn);color:#fff;font-weight:600;font-size:clamp(18px,2vw,22px);line-height:1.25;text-decoration:none;box-shadow:0 12px 30px #8a341a59}
+.btn svg{flex:none;width:24px;height:24px}
+@media(max-width:520px){.btn{padding:19px 24px}}
+.pedir{margin:18px 0 0}.pedir a{color:var(--link);font-weight:600;text-underline-offset:3px}
+form{width:min(100%,380px);margin:26px auto 0;text-align:left}label{display:block;margin:0 0 6px;font-weight:600}
+input{width:100%;margin-bottom:16px;padding:13px 16px;border:1px solid var(--borde);border-radius:12px;background:var(--campo);color:var(--tit);font:16px Figtree,system-ui,sans-serif}
+input:focus-visible,.pedir a:focus-visible{outline:3px solid var(--foco);outline-offset:2px}input::placeholder{color:var(--muted);opacity:.8}
+form .btn{width:100%;margin-top:8px;border:0;cursor:pointer;font-family:inherit}.btn[disabled]{opacity:.65;cursor:wait}
+.error{margin:8px 0 0;min-height:24px;color:var(--mal);text-align:center}[hidden]{display:none!important}#listo:focus{outline:none}
+.btn:hover{background:var(--btn2)}
+.btn:focus-visible{outline:3px solid var(--foco);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="fondo" aria-hidden="true"><div class="f-cab"><i></i><i></i></div><div class="f-bar"></div><div class="f-pag"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div>
+<main>
+<div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="18 20 556 492" role="img" aria-label="CESFAM Pomaire"><g fill="#84613C"><path d="M28 260C34 135 145 38 342 60C352 34 392 24 432 33C392 34 366 54 370 98C376 166 432 252 502 249C552 238 552 150 500 80C552 124 578 186 562 240C557 262 546 274 532 281C532 410 426 502 280 502C224 502 190 486 160 466C142 456 124 454 110 449C112 432 152 434 184 449C220 466 262 472 303 466C306 452 290 446 270 440C246 430 244 408 262 411C286 424 306 432 336 429C376 432 404 430 424 416C462 388 484 344 480 282C404 262 340 196 337 113C262 92 180 96 122 134C74 164 44 208 28 260Z"/><path d="M107 465C130 460 168 470 200 492C166 488 118 484 107 465Z"/><path d="M114 485C136 482 160 487 186 498C160 501 122 500 114 485Z"/></g><g fill="#DC633C"><ellipse cx="250" cy="273" rx="25" ry="22"/><path d="M155 252C150 238 168 232 178 243C196 268 216 300 248 303C284 302 306 278 330 262C342 254 354 264 348 276C336 304 290 330 286 362C284 380 284 390 286 402C262 392 240 400 240 418C242 436 262 444 274 452C256 462 226 460 205 450C208 400 208 350 194 318C182 296 164 276 155 252Z"/></g><g fill="#BE3C87"><ellipse cx="128" cy="333" rx="18" ry="16"/><path d="M60 338C58 326 72 324 84 332C100 344 114 358 132 358C156 356 170 326 184 300C190 316 192 330 188 346C164 376 178 414 194 443C176 428 156 424 134 418C132 392 112 376 90 362C76 354 64 348 60 338Z"/></g><g fill="#9DC158"><ellipse cx="388" cy="321" rx="20" ry="18"/><path d="M332 294C340 322 356 348 382 351C408 350 424 332 440 324C452 320 458 330 450 338C434 356 408 366 402 392C400 402 398 410 392 416C368 414 344 412 320 416C336 390 336 350 320 320C322 308 326 300 332 294Z"/></g></svg></div>
+<h1>Centro de Salud Familiar <span>Alfarera Rosa Reyes Vilches</span></h1>
+<a class="btn" href="https://accounts.google.com/AccountChooser?hd=cormumel.cl&amp;continue=https%3A%2F%2Fscript.google.com%2Fa%2Fmacros%2Fcormumel.cl%2Fs%2FAKfycbyRaLyAx2w4RS77RKxO_JoRKKIWGUjCfRHQoXK5-bAYZN54_KIAaJgTsOpGOyd2xW4p%2Fexec" target="_top">Entrar con mi cuenta institucional<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<p class="pedir">¿No puedes entrar? <a href="https://accounts.google.com/AccountChooser?hd=cormumel.cl&amp;continue=https%3A%2F%2Fscript.google.com%2Fa%2Fmacros%2Fcormumel.cl%2Fs%2FAKfycbyRaLyAx2w4RS77RKxO_JoRKKIWGUjCfRHQoXK5-bAYZN54_KIAaJgTsOpGOyd2xW4p%2Fexec" target="_top">Solicitar acceso</a></p>
+<p class="menor">Intranet · Versión beta</p>
+</main>
+</body>
+</html>
